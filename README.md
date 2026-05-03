@@ -16,10 +16,16 @@ Clean raw data and extract insights using visualization.
 - Performed analysis
 - Created visualizations
 
-## Output
-- Bar Chart (Average Salary)
-- Histogram (Distribution)
-- Boxplot (Outliers)
+## 📊 Output & Visualizations
+
+### 🔹 Average Salary by Department
+![Bar Chart](bar_chart.png)
+
+### 🔹 Salary Distribution
+![Histogram](histogram.png)
+
+### 🔹 Outlier Detection (Boxplot)
+![Boxplot](boxplot.png)
 
 ## Run
 pip install pandas matplotlib seaborn  
